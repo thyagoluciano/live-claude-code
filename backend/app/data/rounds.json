@@ -1,0 +1,220 @@
+[
+  {
+    "number": 1,
+    "name": "Fase de Grupos - 1a Rodada",
+    "status": "finished",
+    "start_date": "2026-06-11",
+    "end_date": "2026-06-14",
+    "matches": [
+      {
+        "home": "Brasil",
+        "away": "Argentina",
+        "home_score": 2,
+        "away_score": 1,
+        "events": [
+          {"player_name": "Vinicius Jr",    "type": "goal",         "minute": 15},
+          {"player_name": "Rodrygo",        "type": "goal",         "minute": 55},
+          {"player_name": "Rodrygo",        "type": "assist",       "minute": 15},
+          {"player_name": "Lautaro Martinez","type": "goal",        "minute": 70},
+          {"player_name": "Rodrigo De Paul","type": "assist",       "minute": 70},
+          {"player_name": "Cristian Romero","type": "yellow_card",  "minute": 45}
+        ]
+      },
+      {
+        "home": "Franca",
+        "away": "Alemanha",
+        "home_score": 3,
+        "away_score": 1,
+        "events": [
+          {"player_name": "Kylian Mbappe",  "type": "goal",         "minute": 10},
+          {"player_name": "Kylian Mbappe",  "type": "goal",         "minute": 38},
+          {"player_name": "Ousmane Dembele","type": "goal",         "minute": 62},
+          {"player_name": "Theo Hernandez", "type": "assist",       "minute": 10},
+          {"player_name": "Eduardo Camavinga","type": "assist",     "minute": 62},
+          {"player_name": "Kai Havertz",    "type": "goal",         "minute": 80},
+          {"player_name": "Antonio Rudiger","type": "yellow_card",  "minute": 35},
+          {"player_name": "Joshua Kimmich", "type": "yellow_card",  "minute": 58}
+        ]
+      },
+      {
+        "home": "Inglaterra",
+        "away": "Brasil",
+        "home_score": 0,
+        "away_score": 1,
+        "events": [
+          {"player_name": "Raphinha",       "type": "goal",         "minute": 33},
+          {"player_name": "Casemiro",       "type": "assist",       "minute": 33},
+          {"player_name": "Jude Bellingham","type": "yellow_card",  "minute": 67},
+          {"player_name": "Kyle Walker",    "type": "yellow_card",  "minute": 72}
+        ]
+      }
+    ],
+    "clean_sheets": {
+      "GK": ["Alisson Becker"],
+      "DEF": ["Marquinhos", "Eder Militao"]
+    }
+  },
+  {
+    "number": 2,
+    "name": "Fase de Grupos - 2a Rodada",
+    "status": "finished",
+    "start_date": "2026-06-15",
+    "end_date": "2026-06-18",
+    "matches": [
+      {
+        "home": "Argentina",
+        "away": "Franca",
+        "home_score": 2,
+        "away_score": 2,
+        "events": [
+          {"player_name": "Lautaro Martinez","type": "goal",        "minute": 20},
+          {"player_name": "Angel Di Maria",  "type": "goal",        "minute": 55},
+          {"player_name": "Thiago Almada",   "type": "assist",      "minute": 20},
+          {"player_name": "Nahuel Molina",   "type": "assist",      "minute": 55},
+          {"player_name": "Kylian Mbappe",   "type": "goal",        "minute": 30},
+          {"player_name": "Kylian Mbappe",   "type": "goal",        "minute": 75},
+          {"player_name": "Ousmane Dembele", "type": "assist",      "minute": 30},
+          {"player_name": "Jules Kounde",    "type": "yellow_card", "minute": 50},
+          {"player_name": "Rodrigo De Paul", "type": "red_card",    "minute": 85}
+        ]
+      },
+      {
+        "home": "Brasil",
+        "away": "Alemanha",
+        "home_score": 4,
+        "away_score": 0,
+        "events": [
+          {"player_name": "Vinicius Jr",     "type": "goal",        "minute": 8},
+          {"player_name": "Vinicius Jr",     "type": "goal",        "minute": 44},
+          {"player_name": "Rodrygo",         "type": "goal",        "minute": 61},
+          {"player_name": "Raphinha",        "type": "goal",        "minute": 88},
+          {"player_name": "Raphinha",        "type": "assist",      "minute": 8},
+          {"player_name": "Casemiro",        "type": "assist",      "minute": 61},
+          {"player_name": "Rodrygo",         "type": "assist",      "minute": 88},
+          {"player_name": "Antonio Rudiger", "type": "yellow_card", "minute": 30},
+          {"player_name": "Joshua Kimmich",  "type": "yellow_card", "minute": 55}
+        ]
+      },
+      {
+        "home": "Inglaterra",
+        "away": "Argentina",
+        "home_score": 1,
+        "away_score": 0,
+        "events": [
+          {"player_name": "Bukayo Saka",     "type": "goal",        "minute": 42},
+          {"player_name": "Jude Bellingham", "type": "assist",      "minute": 42},
+          {"player_name": "Cristian Romero", "type": "yellow_card", "minute": 28},
+          {"player_name": "Thiago Almada",   "type": "yellow_card", "minute": 73}
+        ]
+      }
+    ],
+    "clean_sheets": {
+      "GK": ["Alisson Becker", "Jordan Pickford"],
+      "DEF": ["Marquinhos", "Eder Militao", "Kyle Walker", "Kieran Trippier"]
+    }
+  },
+  {
+    "number": 3,
+    "name": "Fase de Grupos - 3a Rodada",
+    "status": "finished",
+    "start_date": "2026-06-19",
+    "end_date": "2026-06-22",
+    "matches": [
+      {
+        "home": "Brasil",
+        "away": "Franca",
+        "home_score": 1,
+        "away_score": 1,
+        "events": [
+          {"player_name": "Vinicius Jr",     "type": "goal",        "minute": 25},
+          {"player_name": "Rodrygo",         "type": "assist",      "minute": 25},
+          {"player_name": "Kylian Mbappe",   "type": "goal",        "minute": 60},
+          {"player_name": "Theo Hernandez",  "type": "assist",      "minute": 60},
+          {"player_name": "Marquinhos",      "type": "yellow_card", "minute": 48},
+          {"player_name": "Jules Kounde",    "type": "yellow_card", "minute": 52}
+        ]
+      },
+      {
+        "home": "Alemanha",
+        "away": "Argentina",
+        "home_score": 0,
+        "away_score": 2,
+        "events": [
+          {"player_name": "Lautaro Martinez","type": "goal",        "minute": 18},
+          {"player_name": "Angel Di Maria",  "type": "goal",        "minute": 77},
+          {"player_name": "Angel Di Maria",  "type": "assist",      "minute": 18},
+          {"player_name": "Nahuel Molina",   "type": "assist",      "minute": 77},
+          {"player_name": "Joshua Kimmich",  "type": "yellow_card", "minute": 40},
+          {"player_name": "Kai Havertz",     "type": "own_goal",    "minute": 67}
+        ]
+      },
+      {
+        "home": "Inglaterra",
+        "away": "Franca",
+        "home_score": 2,
+        "away_score": 1,
+        "events": [
+          {"player_name": "Jude Bellingham", "type": "goal",        "minute": 12},
+          {"player_name": "Bukayo Saka",     "type": "goal",        "minute": 58},
+          {"player_name": "Jude Bellingham", "type": "assist",      "minute": 58},
+          {"player_name": "Kylian Mbappe",   "type": "goal",        "minute": 45},
+          {"player_name": "Ousmane Dembele", "type": "assist",      "minute": 45},
+          {"player_name": "Eduardo Camavinga","type": "red_card",   "minute": 70},
+          {"player_name": "Kyle Walker",     "type": "yellow_card", "minute": 80}
+        ]
+      }
+    ],
+    "clean_sheets": {
+      "GK": [],
+      "DEF": []
+    }
+  },
+  {
+    "number": 4,
+    "name": "Oitavas de Final",
+    "status": "open",
+    "start_date": "2026-06-28",
+    "end_date": "2026-07-02",
+    "matches": [],
+    "clean_sheets": {
+      "GK": [],
+      "DEF": []
+    }
+  },
+  {
+    "number": 5,
+    "name": "Quartas de Final",
+    "status": "upcoming",
+    "start_date": "2026-07-03",
+    "end_date": "2026-07-06",
+    "matches": [],
+    "clean_sheets": {
+      "GK": [],
+      "DEF": []
+    }
+  },
+  {
+    "number": 6,
+    "name": "Semifinais",
+    "status": "upcoming",
+    "start_date": "2026-07-09",
+    "end_date": "2026-07-10",
+    "matches": [],
+    "clean_sheets": {
+      "GK": [],
+      "DEF": []
+    }
+  },
+  {
+    "number": 7,
+    "name": "Final e Disputa de 3o Lugar",
+    "status": "upcoming",
+    "start_date": "2026-07-14",
+    "end_date": "2026-07-14",
+    "matches": [],
+    "clean_sheets": {
+      "GK": [],
+      "DEF": []
+    }
+  }
+]

@@ -1,0 +1,226 @@
+[
+  {
+    "name": "Alisson Becker",
+    "position": "GK",
+    "country": "Brasil",
+    "base_price": 9.5,
+    "photo_url": "https://media.api-sports.io/football/players/762.png"
+  },
+  {
+    "name": "Weverton",
+    "position": "GK",
+    "country": "Brasil",
+    "base_price": 5.0,
+    "photo_url": "https://media.api-sports.io/football/players/5962.png"
+  },
+  {
+    "name": "Marquinhos",
+    "position": "DEF",
+    "country": "Brasil",
+    "base_price": 8.5,
+    "photo_url": "https://media.api-sports.io/football/players/1767.png"
+  },
+  {
+    "name": "Eder Militao",
+    "position": "DEF",
+    "country": "Brasil",
+    "base_price": 7.5,
+    "photo_url": "https://media.api-sports.io/football/players/2295.png"
+  },
+  {
+    "name": "Casemiro",
+    "position": "MID",
+    "country": "Brasil",
+    "base_price": 8.0,
+    "photo_url": "https://media.api-sports.io/football/players/763.png"
+  },
+  {
+    "name": "Raphinha",
+    "position": "MID",
+    "country": "Brasil",
+    "base_price": 9.0,
+    "photo_url": "https://media.api-sports.io/football/players/48065.png"
+  },
+  {
+    "name": "Vinicius Jr",
+    "position": "FWD",
+    "country": "Brasil",
+    "base_price": 14.0,
+    "photo_url": "https://media.api-sports.io/football/players/184344.png"
+  },
+  {
+    "name": "Rodrygo",
+    "position": "FWD",
+    "country": "Brasil",
+    "base_price": 11.0,
+    "photo_url": "https://media.api-sports.io/football/players/278397.png"
+  },
+  {
+    "name": "Dibu Martinez",
+    "position": "GK",
+    "country": "Argentina",
+    "base_price": 9.0,
+    "photo_url": "https://media.api-sports.io/football/players/1485.png"
+  },
+  {
+    "name": "Cristian Romero",
+    "position": "DEF",
+    "country": "Argentina",
+    "base_price": 8.0,
+    "photo_url": "https://media.api-sports.io/football/players/2295.png"
+  },
+  {
+    "name": "Nahuel Molina",
+    "position": "DEF",
+    "country": "Argentina",
+    "base_price": 6.5,
+    "photo_url": "https://media.api-sports.io/football/players/154766.png"
+  },
+  {
+    "name": "Rodrigo De Paul",
+    "position": "MID",
+    "country": "Argentina",
+    "base_price": 8.5,
+    "photo_url": "https://media.api-sports.io/football/players/1485.png"
+  },
+  {
+    "name": "Thiago Almada",
+    "position": "MID",
+    "country": "Argentina",
+    "base_price": 7.0,
+    "photo_url": "https://media.api-sports.io/football/players/275896.png"
+  },
+  {
+    "name": "Lautaro Martinez",
+    "position": "FWD",
+    "country": "Argentina",
+    "base_price": 13.0,
+    "photo_url": "https://media.api-sports.io/football/players/2295.png"
+  },
+  {
+    "name": "Angel Di Maria",
+    "position": "FWD",
+    "country": "Argentina",
+    "base_price": 7.5,
+    "photo_url": "https://media.api-sports.io/football/players/1490.png"
+  },
+  {
+    "name": "Mike Maignan",
+    "position": "GK",
+    "country": "Franca",
+    "base_price": 8.5,
+    "photo_url": "https://media.api-sports.io/football/players/2748.png"
+  },
+  {
+    "name": "Jules Kounde",
+    "position": "DEF",
+    "country": "Franca",
+    "base_price": 8.0,
+    "photo_url": "https://media.api-sports.io/football/players/155790.png"
+  },
+  {
+    "name": "Theo Hernandez",
+    "position": "DEF",
+    "country": "Franca",
+    "base_price": 7.5,
+    "photo_url": "https://media.api-sports.io/football/players/154784.png"
+  },
+  {
+    "name": "Eduardo Camavinga",
+    "position": "MID",
+    "country": "Franca",
+    "base_price": 8.0,
+    "photo_url": "https://media.api-sports.io/football/players/344820.png"
+  },
+  {
+    "name": "Aurelien Tchouameni",
+    "position": "MID",
+    "country": "Franca",
+    "base_price": 8.5,
+    "photo_url": "https://media.api-sports.io/football/players/346101.png"
+  },
+  {
+    "name": "Kylian Mbappe",
+    "position": "FWD",
+    "country": "Franca",
+    "base_price": 15.0,
+    "photo_url": "https://media.api-sports.io/football/players/278397.png"
+  },
+  {
+    "name": "Ousmane Dembele",
+    "position": "FWD",
+    "country": "Franca",
+    "base_price": 9.5,
+    "photo_url": "https://media.api-sports.io/football/players/154284.png"
+  },
+  {
+    "name": "Manuel Neuer",
+    "position": "GK",
+    "country": "Alemanha",
+    "base_price": 7.5,
+    "photo_url": "https://media.api-sports.io/football/players/2261.png"
+  },
+  {
+    "name": "Antonio Rudiger",
+    "position": "DEF",
+    "country": "Alemanha",
+    "base_price": 7.0,
+    "photo_url": "https://media.api-sports.io/football/players/2262.png"
+  },
+  {
+    "name": "Alphonso Davies",
+    "position": "DEF",
+    "country": "Alemanha",
+    "base_price": 7.5,
+    "photo_url": "https://media.api-sports.io/football/players/184808.png"
+  },
+  {
+    "name": "Joshua Kimmich",
+    "position": "MID",
+    "country": "Alemanha",
+    "base_price": 9.0,
+    "photo_url": "https://media.api-sports.io/football/players/154260.png"
+  },
+  {
+    "name": "Kai Havertz",
+    "position": "FWD",
+    "country": "Alemanha",
+    "base_price": 9.0,
+    "photo_url": "https://media.api-sports.io/football/players/154284.png"
+  },
+  {
+    "name": "Jordan Pickford",
+    "position": "GK",
+    "country": "Inglaterra",
+    "base_price": 7.0,
+    "photo_url": "https://media.api-sports.io/football/players/19220.png"
+  },
+  {
+    "name": "Kyle Walker",
+    "position": "DEF",
+    "country": "Inglaterra",
+    "base_price": 6.5,
+    "photo_url": "https://media.api-sports.io/football/players/629.png"
+  },
+  {
+    "name": "Kieran Trippier",
+    "position": "DEF",
+    "country": "Inglaterra",
+    "base_price": 6.0,
+    "photo_url": "https://media.api-sports.io/football/players/1485.png"
+  },
+  {
+    "name": "Jude Bellingham",
+    "position": "MID",
+    "country": "Inglaterra",
+    "base_price": 12.0,
+    "photo_url": "https://media.api-sports.io/football/players/1485.png"
+  },
+  {
+    "name": "Bukayo Saka",
+    "position": "FWD",
+    "country": "Inglaterra",
+    "base_price": 10.5,
+    "photo_url": "https://media.api-sports.io/football/players/346101.png"
+  }
+]
