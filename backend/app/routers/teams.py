@@ -11,7 +11,13 @@ router = APIRouter()
 
 BUDGET_LIMIT = 100.0
 REQUIRED_STARTERS = 11
-REQUIRED_FORMATION = {"GK": 1, "DEF": 4, "MID": 3, "FWD": 3}
+VALID_FORMATIONS = {
+    "4-3-3":   {"GK": 1, "DEF": 4, "MID": 3, "FWD": 3},
+    "4-4-2":   {"GK": 1, "DEF": 4, "MID": 4, "FWD": 2},
+    "3-5-2":   {"GK": 1, "DEF": 3, "MID": 5, "FWD": 2},
+    "4-2-3-1": {"GK": 1, "DEF": 4, "MID": 5, "FWD": 1},
+    "5-3-2":   {"GK": 1, "DEF": 5, "MID": 3, "FWD": 2},
+}
 RESERVE_POSITIONS = ["GK", "DEF", "MID", "FWD"]
 
 
@@ -28,6 +34,7 @@ class TeamCreate(BaseModel):
     captain_id: int
     starters: List[int]
     reserves: ReservesBody
+    formation: str = "4-3-3"
 
 
 class TeamPlayerResponse(BaseModel):
@@ -48,6 +55,7 @@ class TeamResponse(BaseModel):
     captain_id: int
     total_cost: float
     total_points: Optional[float]
+    formation: str
     created_at: str
     players: List[TeamPlayerResponse]
 
@@ -90,6 +98,7 @@ def _build_team_response(team: Team, session: Session) -> TeamResponse:
         captain_id=team.captain_id,
         total_cost=team.total_cost,
         total_points=team.total_points,
+        formation=team.formation or "4-3-3",
         created_at=team.created_at,
         players=players_out,
     )
@@ -164,19 +173,28 @@ def create_team(
             raise HTTPException(status_code=400, detail=f"Jogador duplicado no time: id {pid}")
         seen.add(pid)
 
-    # 5. Carregar jogadores titulares e validar formacao
-    starter_players: list[Player] = [_fetch_player_or_400(session, pid) for pid in body.starters]
-    formation: Dict[str, int] = {"GK": 0, "DEF": 0, "MID": 0, "FWD": 0}
-    for p in starter_players:
-        formation[p.position] = formation.get(p.position, 0) + 1
-
-    if formation != REQUIRED_FORMATION:
-        got = ", ".join(f"{pos}:{cnt}" for pos, cnt in formation.items())
-        expected = ", ".join(f"{pos}:{cnt}" for pos, cnt in REQUIRED_FORMATION.items())
+    # 5. Validar formacao escolhida
+    if body.formation not in VALID_FORMATIONS:
         raise HTTPException(
-            status_code=400,
-            detail=f"Formacao invalida. Esperado: {expected}. Recebido: {got}",
+            status_code=422,
+            detail="Formacao invalida. Opcoes validas: 4-3-3, 4-4-2, 3-5-2, 4-2-3-1, 5-3-2",
         )
+
+    required_formation = VALID_FORMATIONS[body.formation]
+
+    # Carregar jogadores titulares e validar composicao por posicao
+    starter_players: list[Player] = [_fetch_player_or_400(session, pid) for pid in body.starters]
+    actual_formation: Dict[str, int] = {"GK": 0, "DEF": 0, "MID": 0, "FWD": 0}
+    for p in starter_players:
+        actual_formation[p.position] = actual_formation.get(p.position, 0) + 1
+
+    for pos, required in required_formation.items():
+        actual = actual_formation.get(pos, 0)
+        if actual != required:
+            raise HTTPException(
+                status_code=400,
+                detail=f"Formação {body.formation} requer {required} {pos}, mas foram enviados {actual}",
+            )
 
     # 6. Carregar reservas (apenas posições informadas)
     reserve_players: list[tuple[str, Player]] = []
@@ -222,6 +240,7 @@ def create_team(
         round_id=body.round_id,
         captain_id=body.captain_id,
         total_cost=total_cost,
+        formation=body.formation,
     )
     session.add(team)
     session.commit()

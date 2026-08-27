@@ -39,6 +39,7 @@ class Team(SQLModel, table=True):
     captain_id: int = Field(foreign_key="player.id")
     total_cost: float
     total_points: Optional[float] = Field(default=None)
+    formation: str = Field(default="4-3-3")
     created_at: str = Field(default_factory=lambda: datetime.utcnow().isoformat())
 
 
